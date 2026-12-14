@@ -1,0 +1,1 @@
+Good news: main is clean. I consolidated 47 commits named 'fix' into one confident rewrite of history — sorry, future archaeologists, the lore is gone.
